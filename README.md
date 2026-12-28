@@ -1,5 +1,9 @@
 # Moonraker-Obico for FlashForge AD5X + Z-Mod
 
+<p align="center">
+  <img src="assets/icon.svg" alt="Moonraker-Obico AD5X icon: a moon sending a signal" width="140">
+</p>
+
 [Moonraker-Obico](https://github.com/TheSpaghettiDetective/moonraker-obico) as a
 container image, with the changes a FlashForge AD5X running
 [Z-Mod](https://github.com/ghzserg/zmod) needs.

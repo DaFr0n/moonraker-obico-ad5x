@@ -16,7 +16,7 @@
   <Category>Tools:Utilities</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://github.com/TheSpaghettiDetective.png</Icon>
+  <Icon>https://raw.githubusercontent.com/DaFr0n/moonraker-obico-ad5x/main/assets/icon.png</Icon>
   <ExtraParams>--restart unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>
