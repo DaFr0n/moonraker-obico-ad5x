@@ -40,7 +40,8 @@ For the whole setup (Obico, this image and the TURN relay), see
 
 ## Tags
 
-- `latest`: built from `main`, and again every Monday to pick up upstream releases
+- `latest`: built from `main`. Every Monday it is rebuilt if there is a new upstream
+  image, which [`upstream.txt`](upstream.txt) records
 - Dated versions, such as `2.2.8-20261228`: to stay on, or return to, a known version
 - Branch names: test builds
 
