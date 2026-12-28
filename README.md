@@ -1,7 +1,7 @@
 # Moonraker-Obico for FlashForge AD5X + Z-Mod
 
 <p align="center">
-  <img src="assets/icon.svg" alt="Moonraker-Obico AD5X icon: a moon sending a signal" width="140">
+  <img src="assets/moonraker-obico-icon.png" alt="Obico owl icon" width="160">
 </p>
 
 [Moonraker-Obico](https://github.com/TheSpaghettiDetective/moonraker-obico) as a
@@ -75,3 +75,6 @@ until version 2.1.0. Earlier versions used
 support.
 
 This image is licensed under the AGPL-3.0, like Moonraker-Obico. See [LICENSE](LICENSE).
+
+**Icon:** the owl logo belongs to Obico (TheSpaghettiDetective). It is used here only to show what
+this image is for, and does not mean that the project is official or endorsed.
