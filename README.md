@@ -50,7 +50,23 @@ Every image must pass [`test.sh`](test.sh) before it is published.
 
 `moonraker-obico.cfg` contains the printer's authentication token. Never publish it.
 
-## Licence
+## Upstream projects, source and attribution
 
-Moonraker-Obico is licensed under the AGPL-3.0, and so is this image. See
-[LICENSE](LICENSE). The image labels record the exact upstream image it was built from.
+| Project | Used for | Licence |
+|---|---|---|
+| [Moonraker-Obico](https://github.com/TheSpaghettiDetective/moonraker-obico) by TheSpaghettiDetective | The application and [base image](https://github.com/TheSpaghettiDetective/moonraker-obico/pkgs/container/moonraker-obico) | AGPL-3.0 |
+| [Z-Mod](https://github.com/ghzserg/zmod) by ghzserg | The printer software this image is adapted for. Not included | Apache-2.0 |
+| [Janus](https://github.com/meetecho/janus-gateway) by Meetecho | Webcam streaming, included in the base image | GPL-3.0 |
+
+The image changes two upstream files while it is built, `moonraker_conn.py` and
+`webcam_stream.py`. [`zmod-entrypoint.sh`](zmod-entrypoint.sh) contains every change, so
+this repository and the upstream source together are the image's complete source. The
+image's labels record the exact upstream image and the commit of this repository.
+
+This work was part of [obico-ad5x-unraid](https://github.com/DaFr0n/obico-ad5x-unraid)
+until version 2.1.0. Earlier versions used
+[pull request #130](https://github.com/TheSpaghettiDetective/moonraker-obico/pull/130) by
+[ddm-j](https://github.com/ddm-j), which upstream has since replaced with its own relay
+support.
+
+This image is licensed under the AGPL-3.0, like Moonraker-Obico. See [LICENSE](LICENSE).
