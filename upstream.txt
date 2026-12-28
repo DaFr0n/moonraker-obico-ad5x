@@ -1,0 +1,2 @@
+image: ghcr.io/thespaghettidetective/moonraker-obico:latest
+digest: sha256:0492a084ca2f7dfe9fec1cf7611493cbf76306bbb9c9d1b3254ea964b101bfaf
